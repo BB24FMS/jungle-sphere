@@ -1,2 +1,1 @@
-body{margin:0;overflow:hidden;background:#000;font-family:Arial;color:#fff}
-#hud{position:absolute;top:10px;left:10px;z-index:100}
+body{margin:0;overflow:hidden;background:#000;color:#fff;font-family:Arial}#hud{position:absolute;top:10px;left:10px;z-index:10}

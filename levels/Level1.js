@@ -1,0 +1,1 @@
+export class Level1{constructor(scene){const g=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.MeshStandardMaterial({color:0x228822}));g.rotation.x=-Math.PI/2;scene.add(g);for(let i=0;i<10;i++){const c=new THREE.Mesh(new THREE.BoxGeometry(2,2,2),new THREE.MeshStandardMaterial({color:0xffd700}));c.position.set(i*4-20,1, -5);scene.add(c);}}}
